@@ -1621,7 +1621,7 @@
   "person": "Persona",
   "person_age_months": "hace {months, plural, one {# mes} other {# meses}}",
   "person_age_year_months": "1 año y {months, plural, one {# mes} other {# meses}}",
-  "person_age_years": "{years, plural, other {# años}}",
+  "person_age_years": "{years, plural, one {# año} other {# años}}",
   "person_birthdate": "Nacido el {date}",
   "person_hidden": "{name}{hidden, select, true { (oculto)} other {}}",
   "person_recognized": "Persona reconocida",

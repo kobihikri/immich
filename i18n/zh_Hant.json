@@ -1621,7 +1621,7 @@
   "person": "人物",
   "person_age_months": "{months, plural, one {# 個月} other {# 個月}}",
   "person_age_year_months": "1 年 {months, plural, one {# 個月} other {# 個月}}",
-  "person_age_years": "{years, plural, other {# 歲}}",
+  "person_age_years": "{years, plural, one {# 歲} other {# 歲}}",
   "person_birthdate": "出生於 {date}",
   "person_hidden": "{name}{hidden, select, true {（隱藏）} other {}}",
   "person_recognized": "已辨識人物",
